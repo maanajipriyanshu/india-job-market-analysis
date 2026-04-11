@@ -38,4 +38,4 @@ india_job_market/
 2. Run notebooks/02_eda.py
 3. Import cleaned CSV into MySQL
 4. Run sql/analysis_queries.sql
-5. Open dashboard/india_jobs.pbix in Power BI
+5. Open dashboard/india_jobs.pbix in Power BI 
